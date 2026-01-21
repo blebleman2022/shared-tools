@@ -1,0 +1,35 @@
+# Web框架
+fastapi>=0.104.0
+uvicorn[standard]>=0.24.0
+
+# 内容解析 - 使用requests-html替代jina以避免依赖冲突
+requests==2.31.0
+beautifulsoup4==4.12.0
+lxml==4.9.3
+
+# 文档处理
+markdown==3.5.1
+pymdown-extensions==10.6
+
+# 图表生成
+plotly==5.17.0
+kaleido==0.2.1
+
+# 数据处理
+pandas==2.1.4
+numpy==1.26.2
+
+# 图像处理
+Pillow==10.1.0
+
+# API和序列化
+pydantic>=2.0.0
+python-multipart==0.0.6
+
+# 环境管理
+python-dotenv==1.0.0
+pydantic-settings==2.1.0
+
+# 工具库
+aiofiles==23.2.1
+httpx==0.25.0
